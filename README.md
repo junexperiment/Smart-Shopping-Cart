@@ -1,9 +1,6 @@
 
-  # Smart Robotic Shopping Cart App (Community)
-
-  This is a code bundle for Smart Robotic Shopping Cart App (Community). The original project is available at https://www.figma.com/design/rJMljGqyC1Ch0PQ0wtXqvl/Smart-Robotic-Shopping-Cart-App--Community-.
-
-  ## Running the code
+  # Smart Robotic Shopping Cart 
+  to run the code please follow 
 
   Run `npm i` to install the dependencies.
 
